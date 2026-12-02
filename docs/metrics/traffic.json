@@ -436,6 +436,10 @@
       "2026-11-29": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 3,
+        "uniques": 3
       }
     },
     "referrers": {
@@ -1870,6 +1874,23 @@
           "referrer": "teams.public.onecdn.static.microsoft",
           "uniques": 1
         }
+      ],
+      "2026-12-02": [
+        {
+          "count": 2,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "teams.public.onecdn.static.microsoft",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2306,6 +2327,10 @@
         "uniques": 0
       },
       "2026-11-29": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-30": {
         "count": 0,
         "uniques": 0
       }
@@ -2849,6 +2874,10 @@
       "2026-11-29": {
         "count": 11,
         "uniques": 7
+      },
+      "2026-11-30": {
+        "count": 3,
+        "uniques": 3
       }
     },
     "referrers": {
@@ -5486,6 +5515,43 @@
           "referrer": "kdl.kcl.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-02": [
+        {
+          "count": 5,
+          "referrer": "Google",
+          "uniques": 3
+        },
+        {
+          "count": 4,
+          "referrer": "linkedin.com",
+          "uniques": 4
+        },
+        {
+          "count": 3,
+          "referrer": "ukc-word-edit.officeapps.live.com",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "referrer": "movingpixel.net",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "referrer": "com.linkedin.android",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kcl.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -5924,6 +5990,10 @@
       "2026-11-29": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-11-30": {
+        "count": 10,
+        "uniques": 3
       }
     }
   }
