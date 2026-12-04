@@ -444,6 +444,14 @@
       "2026-12-01": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 12,
+        "uniques": 12
+      },
+      "2026-12-03": {
+        "count": 13,
+        "uniques": 7
       }
     },
     "referrers": {
@@ -1912,6 +1920,28 @@
           "referrer": "teams.public.onecdn.static.microsoft",
           "uniques": 1
         }
+      ],
+      "2026-12-04": [
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "teams.public.onecdn.static.microsoft",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2357,6 +2387,14 @@
       },
       "2026-12-01": {
         "count": 2,
+        "uniques": 2
+      },
+      "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 10,
         "uniques": 2
       }
     }
@@ -2907,6 +2945,14 @@
       "2026-12-01": {
         "count": 3,
         "uniques": 3
+      },
+      "2026-12-02": {
+        "count": 20,
+        "uniques": 14
+      },
+      "2026-12-03": {
+        "count": 6,
+        "uniques": 6
       }
     },
     "referrers": {
@@ -5613,6 +5659,38 @@
           "referrer": "kdl.kcl.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-04": [
+        {
+          "count": 4,
+          "referrer": "Google",
+          "uniques": 2
+        },
+        {
+          "count": 3,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 2,
+          "referrer": "linkedin.com",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "referrer": "kcl.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "movingpixel.net",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ukc-word-edit.officeapps.live.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -6059,6 +6137,14 @@
       "2026-12-01": {
         "count": 6,
         "uniques": 1
+      },
+      "2026-12-02": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-03": {
+        "count": 4,
+        "uniques": 2
       }
     }
   }
