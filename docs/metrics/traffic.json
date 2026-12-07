@@ -460,6 +460,10 @@
       "2026-12-05": {
         "count": 12,
         "uniques": 11
+      },
+      "2026-12-06": {
+        "count": 23,
+        "uniques": 20
       }
     },
     "referrers": {
@@ -1979,6 +1983,18 @@
           "referrer": "kdl.kcl.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-07": [
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2441,6 +2457,10 @@
       "2026-12-05": {
         "count": 4,
         "uniques": 4
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -3006,6 +3026,10 @@
       "2026-12-05": {
         "count": 22,
         "uniques": 14
+      },
+      "2026-12-06": {
+        "count": 16,
+        "uniques": 12
       }
     },
     "referrers": {
@@ -5803,6 +5827,33 @@
           "referrer": "ukc-word-edit.officeapps.live.com",
           "uniques": 1
         }
+      ],
+      "2026-12-07": [
+        {
+          "count": 4,
+          "referrer": "Google",
+          "uniques": 2
+        },
+        {
+          "count": 3,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 1,
+          "referrer": "kcl.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "movingpixel.net",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ukc-word-edit.officeapps.live.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -6265,6 +6316,10 @@
       "2026-12-05": {
         "count": 8,
         "uniques": 3
+      },
+      "2026-12-06": {
+        "count": 0,
+        "uniques": 0
       }
     }
   }
