@@ -464,6 +464,10 @@
       "2026-12-06": {
         "count": 23,
         "uniques": 20
+      },
+      "2026-12-07": {
+        "count": 2,
+        "uniques": 2
       }
     },
     "referrers": {
@@ -1995,6 +1999,18 @@
           "referrer": "kdl.kcl.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-08": [
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2461,6 +2477,10 @@
       "2026-12-06": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -2562,6 +2582,9 @@
       "visitors": 12
     },
     "2026-11-28": {
+      "visitors": 12
+    },
+    "2026-12-08": {
       "visitors": 12
     }
   },
@@ -3030,6 +3053,10 @@
       "2026-12-06": {
         "count": 16,
         "uniques": 12
+      },
+      "2026-12-07": {
+        "count": 4,
+        "uniques": 4
       }
     },
     "referrers": {
@@ -5854,6 +5881,33 @@
           "referrer": "ukc-word-edit.officeapps.live.com",
           "uniques": 1
         }
+      ],
+      "2026-12-08": [
+        {
+          "count": 3,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "movingpixel.net",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ukc-word-edit.officeapps.live.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -6320,6 +6374,10 @@
       "2026-12-06": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-07": {
+        "count": 6,
+        "uniques": 3
       }
     }
   }
