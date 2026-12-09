@@ -1,0 +1,214 @@
+{
+    "meta": {
+        "type": "collection",
+        "comment": "Two batches of videos from NWFA; 400 items",
+        "pipelines": {
+            "default": {
+                "operations": [
+                    {
+                        "operator": "clip_full_video",
+                        "notes": "low resource (cpu) & fast"
+                    },
+                    {
+                        "operator": "extract_sound_ffmpeg",
+                        "notes": "low resource (cpu); tested with 16 cores.",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "detect_speech_vad",
+                        "params": {
+                        },
+                        "notes": "low resource (1 cpu core); cpu: 1; 12GB ram; 1/25 of real time (10 hours)",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "transcribe_vad_parakeet",
+                        "params": {
+                            "model": "nvidia/canary-1b-v2",
+                            "cpu_only": 0
+                        },
+                        "notes": "tested on 40+GB GPU & 40GB RAM; speed: 1/5 of real time; cpu: 8",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "transcription_vad_sub",
+                        "params": {
+                        },
+                        "notes": "very low resource (cpu); cpu: 1; 8GB ram; 1 minute/385 vids",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "sub_clips_ffmpeg",
+                        "params": {
+                        },
+                        "notes": "low resource (cpu); cpu: 8; 12GB ram; 1/9.65 of real time (1 day)",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "answer_separators_vlm",
+                        "params": {
+                        },
+                        "notes": "80gb vram, 8 cpu, 60gb ram",
+                        "exclude": "-sub"
+                    },
+                    {
+                        "operator": "separate_clips_ffmpeg",
+                        "params": {
+                        },
+                        "notes": "low resource (cpu); cpu 8, 8g ram; 1/34 RT (7h)",
+                        "exclude": "-full.mp4"
+                    },
+                    {
+                        "operator": "answer_clips_vlm",
+                        "params": {
+                        },
+                        "notes": "80G VRAM, 40G RAM, 8 cpu, 1/6 RT",
+                        "exclude": "-full.mp4|-sub.mp4"
+                    },
+                    {
+                        "operator": "answer_clips_vlm",
+                        "params": {
+                            "filter_questions": "secondpass1"
+                        },
+                        "notes": "80G VRAM, 40G RAM, 8 cpu, 1/6 RT",
+                        "exclude": "-full.mp4|-sub.mp4"
+                    }
+                ]
+            }
+        },
+        "params": {
+            "separate_clips_ffmpeg": {
+            },
+            "transcription_vad_sub": {
+                "split_long_segments": 1
+            },
+            "transcribe_speech_parakeet": {
+                "model": "nvidia/canary-1b-v2"
+            },
+            "answer_clips_vlm": {
+                "model": "RedHatAI/Qwen3.8-27B-INT4",
+                "seed": 1234,
+                "reasoning_effort": "xhigh",
+                "video_tokens": "64k",
+                "max_tokens": "30k",
+                "max_fps": 1,
+                "api_base": "http://localhost:30000/v1",
+                "filter_questions": "misc3",
+                "questions": {
+                    "secondpass1": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a very diverse collection at a national screen archive.",
+                            "Sometimes a professional programme can contain raw unedited rushes with outtakes or retakes.", 
+                            "Returns a valid JSON dictionary with the following keys:",
+                            "* programme ('true' if this is an actual programme with meaningful content that can be broadcast; 'false' if this is mostly visual markers like blank screen, color bars, white noise),",
+                            "* bands (a list of music bands featuring in this programme, for each one its `name` and a list of `activities` such as 'music video', 'studio performance', 'concert performance', 'interview', 'other'; [] if no band in the programme),",
+                            "* environment (in two words maximum, the primary type of environment the programme takes place in, such as `forest`, `street`, `studio`, `school`)"
+                        ]
+                    },
+                    "misc3": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a very diverse collection at a national screen archive.",
+                            "Sometimes a professional programme can contain raw unedited rushes with outtakes or retakes.", 
+                            "Returns a json dictionary with the following keys:",
+                            "* year (the year the programme was made, only if specified and certain),",
+                            "* title (the title of the programme, only if specified and certain),",
+                            "* places (unique toponyms where the programme takes place; only if certain and mentioned on a sign or in subtitles),",
+                            "* segments (list of main chapters or major segments, for each a `title` and a `starting` timecode),",
+                            "* summary (one very concise sentence summarising the content of the programme),",
+                            "* synopsis (short paragraph summarising the content of the programme; don't mention possible visual transitions at the start),",
+                            "* colour (either: black-and-white or colour or sepia or colour-and-black-and-white),",
+                            "* category (one or more values from: Travel and transportation; Home and family; Sport and leisure; Landscape and buildings; Industry and occupations; Wartime; Culture and traditions; Health, Welfare and Education; No idea),",
+                            "* category2 (one or more values from: Cinema Newsreel; Local Cinema Topicals; Promotional/Advertising; Educational/Training; Scientific; Factual Record; Fiction; Home Movies; Special Interest; Amateur),",
+                            "* keywords (10 key topical or thematic tags for this programme; avoid overly specific tags like place names, people or objects),",
+                            "* credits (if specified; use a dictionary with keys for roles and name(s) for values)."
+                        ]
+                    },
+                    "misc2": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a national archive. Returns a json dictionary with the following keys:", 
+                            "* year (the year the programme was made, only if specified and certain),",
+                            "* place (shortlist of regions or specific identifiable place names where this is filmed),",
+                            "* title (the title of the programme, if specified),",
+                            "* segments (list of main chapters or major segments, for each a `title` and a `starting` timecode),",
+                            "* summary (one very concise sentence summarising the content of the programme),",
+                            "* synopsis (one longer sentence summary of the content of the programme),",
+                            "* colour (either: black-and-white or colour or sepia or colour-and-black-and-white),",
+                            "* fiction (yes if definitively fiction, no otherwise),",
+                            "* types (one or more values from tv news, amateur, educational, sponsored, advertising, animation, documentary, promotional, fiction, drama, tv sports, instructional, religion, comedy, horror, home movie, scientific),",
+                            "* keywords (10 key topical or thematic tags for this programme; avoid overly specific tags like place names, people or objects),",
+                            "* credits (if specified)."
+                        ]
+                    },
+                    "misc1": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a national archive. Returns a json dictionary with the following keys:", 
+                            "* year (the year the programme was made, if specified),",
+                            "* place (name of one region or specific place where this takes place),",
+                            "* title (the title of the programme, if specified),",
+                            "* segments (if present in the programme, list of main chapters or segments, for each a `title` and a `starting` timecode),",
+                            "* synopsis (one short sentence summary of the content of the programme),",
+                            "* colour (either: black-and-white or colour or sepia or colour-and-balck-and-white),",
+                            "* fiction (yes if fiction, no otherwise),",
+                            "* types (one or more values from tv news, amateur, educational, sponsored, documentary, promotional, fiction, drama, tv sports, instructional, religion, comedy),",
+                            "* keywords (10 characteristic topical keywords for this programme that could help for online search or finding related programmes),",
+                            "* credits (if specified)."
+                        ]
+                    }
+                }            
+            },
+            "answer_separators_vlm": {
+                "model": "RedHatAI/Qwen3.8-27B-INT4",
+                "seed": 1234,
+                "reasoning_effort": "xhigh",
+                "video_tokens": "64k",
+                "max_tokens": "30k",
+                "max_fps": 2,
+                "api_base": "http://localhost:30000/v1",
+                "filter_questions": "sep1",
+                "questions": {
+                    "sep1": {
+                        "question": "List every full-screen separator between distinct programmes. A visual separator usually looks like SMPTE color bars, blank screen, production card, countdown leaders, static or white noise. It is always totally distinct in style from surrounding programmes, usually non-photographic and never intended for public audience. Compare with programmes on either side of the separator to confirm this. Return an empty list if the input doesn't contain any definite separator. Other screens within a programme like ending credits or chapter titles should not be reported as programme separators but may help finding/confirming nearby separators."
+                    },
+                    "sep1.ws1": {
+                        "question": "List every full-screen separator between distinct programmes. A visual separator usually looks like SMPTE color bars, blank screen, production card, countdown leaders, static or white noise. It is always totally distinct in style from surrounding programmes, usually non-photographic and never intended for public audience. Compare with programmes on either side of the separator to confirm this. Return an empty list if the input doesn't contain any definite separator. Other screens within a programme like ending credits or chapter titles should not be reported as programme separators but may help finding/confirming nearby separators."
+                    }
+                }
+            }
+        }
+    },
+    "data": [
+        {
+            "type": "collection",
+            "id": "nwfa-400",
+            "attributes": {
+                "name": "NWFA",
+                "collector": "NWFA",
+                "description": "400 videos from NWFA: 200 from Channel M + 200 from rest of collection",
+                "origin": "various",
+                "path": "./batches",
+                "annotations_path": "",
+                "filters": {
+                    "sample20": "N_6975886_|N_6970722_|NWFA 543 |NWFA 58 |NWFA 473 |N_6966411_|NWFA 611 |N_6975894_|N_6977195_|NWFA 7257 |NWFA 4220 |N_6967905_|NWFA 143 |NWFA 7766 |NWFA 57 |NWFA 5775 |NWFA 9280 |N_6970720_|N_6967906_|N_6975915_",
+                    "sample15": "N_6975915_|NWFA 57 |NWFA 473 |NWFA 543 |N_6966411_|N_6967905_|N_6970722_|N_6975886_|N_6977195_|N_6975894_|NWFA 58 |NWFA 7766 |NWFA 4220 |NWFA 143 |N_6970720_",
+                    "sample10": "NWFA 58 |NWFA 57 |N_6977195_|N_6975894_|N_6975915_|N_6966411_|NWFA 4220 |NWFA 143 |N_6967905_|NWFA 473 ",
+                    "sample4": "NWFA 58 |NWFA 57 |N_6975915_|N_6975894_",                
+                    "sample2": "NWFA 58 |N_6975915_",                
+                    "sample1": "NWFA 58 ",
+                    "sample1b": "N_6975915_",
+                    "part1": "N_696",
+                    "part2": "N_6975",
+                    "part3": "N_6977",
+                    "part4": "N_6978",
+                    "part5": "NWFA 4",
+                    "part6": "NWFA 5",
+                    "part7": "NWFA 6",
+                    "half1": "NWFA ",
+                    "half2": "N_6",
+                    "replay1": "N_6977100_",
+                    "replay30": "N_6966471_|N_6967854_|N_6969237_|N_6970721_|N_6970722_|N_6970744_|N_6970779_|N_6972167_|N_6972180_|N_6975850_|N_6975863_|N_6975913_|N_6975915_|N_6975916_|N_6975928_|N_6975932_|N_6977100_|N_6977116_|N_6977153_|N_6977156_|N_6977244_|N_6977245_|N_6978625_|N_6978635_|N_6978661_|N_6978666_|N_6978692_|N_6978693_|N_6978701_|N_6997954_",
+                    "replay10": "N_6966471_|N_6967854_|N_6969237_|N_6970721_|N_6970722_|N_6970744_|N_6970779_|N_6972167_|N_6977100_|N_6975915_"
+                }
+            }            
+        }
+    ]
+}
