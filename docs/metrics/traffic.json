@@ -2027,6 +2027,18 @@
           "referrer": "kdl.kcl.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-10": [
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -5934,6 +5946,33 @@
         }
       ],
       "2026-12-09": [
+        {
+          "count": 3,
+          "referrer": "kdl.kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "movingpixel.net",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ukc-word-edit.officeapps.live.com",
+          "uniques": 1
+        }
+      ],
+      "2026-12-10": [
         {
           "count": 3,
           "referrer": "kdl.kcl.ac.uk",
