@@ -179,34 +179,20 @@
     "data": [
         {
             "type": "collection",
-            "id": "nwfa-400",
+            "id": "nis",
             "attributes": {
-                "name": "NWFA",
-                "collector": "NWFA",
-                "description": "400 videos from NWFA: 200 from Channel M + 200 from rest of collection",
+                "name": "NIS",
+                "collector": "NIS",
+                "description": "400 videos from NIS",
                 "origin": "various",
                 "path": "./batches",
                 "annotations_path": "",
                 "filters": {
-                    "sample20": "N_6975886_|N_6970722_|NWFA 543 |NWFA 58 |NWFA 473 |N_6966411_|NWFA 611 |N_6975894_|N_6977195_|NWFA 7257 |NWFA 4220 |N_6967905_|NWFA 143 |NWFA 7766 |NWFA 57 |NWFA 5775 |NWFA 9280 |N_6970720_|N_6967906_|N_6975915_",
-                    "sample15": "N_6975915_|NWFA 57 |NWFA 473 |NWFA 543 |N_6966411_|N_6967905_|N_6970722_|N_6975886_|N_6977195_|N_6975894_|NWFA 58 |NWFA 7766 |NWFA 4220 |NWFA 143 |N_6970720_",
-                    "sample10": "NWFA 58 |NWFA 57 |N_6977195_|N_6975894_|N_6975915_|N_6966411_|NWFA 4220 |NWFA 143 |N_6967905_|NWFA 473 ",
-                    "sample4": "NWFA 58 |NWFA 57 |N_6975915_|N_6975894_",                
-                    "sample2": "NWFA 58 |N_6975915_",                
-                    "sample1": "NWFA 58 ",
-                    "sample1b": "N_6975915_",
-                    "part1": "N_696",
-                    "part2": "N_6975",
-                    "part3": "N_6977",
-                    "part4": "N_6978",
-                    "part5": "NWFA 4",
-                    "part6": "NWFA 5",
-                    "part7": "NWFA 6",
-                    "half1": "NWFA ",
-                    "half2": "N_6",
-                    "replay1": "N_6977100_",
-                    "replay30": "N_6966471_|N_6967854_|N_6969237_|N_6970721_|N_6970722_|N_6970744_|N_6970779_|N_6972167_|N_6972180_|N_6975850_|N_6975863_|N_6975913_|N_6975915_|N_6975916_|N_6975928_|N_6975932_|N_6977100_|N_6977116_|N_6977153_|N_6977156_|N_6977244_|N_6977245_|N_6978625_|N_6978635_|N_6978661_|N_6978666_|N_6978692_|N_6978693_|N_6978701_|N_6997954_",
-                    "replay10": "N_6966471_|N_6967854_|N_6969237_|N_6970721_|N_6970722_|N_6970744_|N_6970779_|N_6972167_|N_6977100_|N_6975915_"
+                    "sample10": "fh0058|fh0037|fh0015|fh0011|fh0023|fh0042|fh0021|fh0019|fh0030|fh0068",
+                    "sample4": "fh0058|fh0037|fh0015|fh0011",
+                    "sample2": "fh0058|fh0037",                
+                    "sample1": "fh0058",
+                    "sample1b": "fh0037"
                 }
             }            
         }
