@@ -61,6 +61,7 @@
                     {
                         "operator": "answer_clips_vlm",
                         "params": {
+                            "filter_questions": "misc3"
                         },
                         "notes": "80G VRAM, 40G RAM, 8 cpu, 1/6 RT",
                         "exclude": "-full.mp4|-sub.mp4"
@@ -68,7 +69,7 @@
                     {
                         "operator": "answer_clips_vlm",
                         "params": {
-                            "filter_questions": "secondpass1"
+                            "filter_questions": "programme,brands"
                         },
                         "notes": "80G VRAM, 40G RAM, 8 cpu, 1/6 RT",
                         "exclude": "-full.mp4|-sub.mp4"
@@ -95,6 +96,26 @@
                 "api_base": "http://localhost:30000/v1",
                 "filter_questions": "misc3",
                 "questions": {
+                    "brands": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a very diverse collection at a national screen archive.",
+                            "Sometimes a professional programme can contain raw unedited rushes with outtakes or retakes.", 
+                            "Find all visual occurrences of organisation name in the video, whether commercial or not.",
+                            "Returns a valid JSON array of occurrences, with the following keys for each occurence:",
+                            "* `name` (the name of the organisation),",
+                            "* `support` (on what the name appears e.g. shop, can, poster, billboard, building, clothes, badge),",
+                            "* `timecode` (when in the video that visual occurrence occurs)"
+                        ]
+                    },
+                    "programme": {
+                        "question_MULTILINES": [
+                            "The attached video is a single programme from a very diverse collection at a national screen archive.",
+                            "Sometimes a professional programme can contain raw unedited rushes with outtakes or retakes.", 
+                            "Returns a valid JSON dictionary with the following keys:",
+                            "* `programme` ('true' if this is an actual programme with meaningful content that can be broadcast; 'false' if this is mostly visual markers like blank screen, color bars, white noise),",
+                            "* `environment` (in two words maximum, the primary type of environment the programme takes place in, such as `forest`, `street`, `studio`, `school`)"
+                        ]
+                    },
                     "secondpass1": {
                         "question_MULTILINES": [
                             "The attached video is a single programme from a very diverse collection at a national screen archive.",
@@ -110,17 +131,17 @@
                             "The attached video is a single programme from a very diverse collection at a national screen archive.",
                             "Sometimes a professional programme can contain raw unedited rushes with outtakes or retakes.", 
                             "Returns a json dictionary with the following keys:",
-                            "* year (the year the programme was made, only if specified and certain),",
-                            "* title (the title of the programme, only if specified and certain),",
-                            "* places (unique toponyms where the programme takes place; only if certain and mentioned on a sign or in subtitles),",
-                            "* segments (list of main chapters or major segments, for each a `title` and a `starting` timecode),",
-                            "* summary (one very concise sentence summarising the content of the programme),",
-                            "* synopsis (short paragraph summarising the content of the programme; don't mention possible visual transitions at the start),",
-                            "* colour (either: black-and-white or colour or sepia or colour-and-black-and-white),",
-                            "* category (one or more values from: Travel and transportation; Home and family; Sport and leisure; Landscape and buildings; Industry and occupations; Wartime; Culture and traditions; Health, Welfare and Education; No idea),",
-                            "* category2 (one or more values from: Cinema Newsreel; Local Cinema Topicals; Promotional/Advertising; Educational/Training; Scientific; Factual Record; Fiction; Home Movies; Special Interest; Amateur),",
-                            "* keywords (10 key topical or thematic tags for this programme; avoid overly specific tags like place names, people or objects),",
-                            "* credits (if specified; use a dictionary with keys for roles and name(s) for values)."
+                            "* `year` (the year the programme was made, only if specified and certain),",
+                            "* `title` (the title of the programme, only if specified and certain),",
+                            "* `places` (unique toponyms where the programme takes place; only if certain and mentioned on a sign or in subtitles),",
+                            "* `segments` (list of main chapters or major segments, for each a `title` and a `starting` timecode),",
+                            "* `summary` (one very concise sentence summarising the content of the programme),",
+                            "* `synopsis` (short paragraph summarising the content of the programme; don't mention possible visual transitions at the start),",
+                            "* `colour` (either: black-and-white or colour or sepia or colour-and-black-and-white),",
+                            "* `category` (one or more values from: Travel and transportation; Home and family; Sport and leisure; Landscape and buildings; Industry and occupations; Wartime; Culture and traditions; Health, Welfare and Education; No idea),",
+                            "* `category2` (one or more values from: Cinema Newsreel; Local Cinema Topicals; Promotional/Advertising; Educational/Training; Scientific; Factual Record; Fiction; Home Movies; Special Interest; Amateur),",
+                            "* `keywords` (10 key topical or thematic tags for this programme; avoid overly specific tags like place names, people or objects),",
+                            "* `credits` (if specified; use a dictionary with keys for roles and name(s) for values)"
                         ]
                     },
                     "misc2": {
