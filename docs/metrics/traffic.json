@@ -512,6 +512,10 @@
       "2026-12-18": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-19": {
+        "count": 9,
+        "uniques": 8
       }
     },
     "referrers": {
@@ -2185,6 +2189,23 @@
           "referrer": "github.com",
           "uniques": 1
         }
+      ],
+      "2026-12-20": [
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ccpahc.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2699,6 +2720,10 @@
       "2026-12-18": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -3328,6 +3353,10 @@
       "2026-12-18": {
         "count": 33,
         "uniques": 12
+      },
+      "2026-12-19": {
+        "count": 8,
+        "uniques": 6
       }
     },
     "referrers": {
@@ -6389,6 +6418,18 @@
           "referrer": "github.com",
           "uniques": 1
         }
+      ],
+      "2026-12-20": [
+        {
+          "count": 5,
+          "referrer": "kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -6903,6 +6944,10 @@
       "2026-12-18": {
         "count": 11,
         "uniques": 3
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
       }
     }
   }
