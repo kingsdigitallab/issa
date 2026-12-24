@@ -2269,6 +2269,23 @@
           "referrer": "github.com",
           "uniques": 1
         }
+      ],
+      "2026-12-24": [
+        {
+          "count": 3,
+          "referrer": "Google",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "referrer": "ccpahc.ac.uk",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "github.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -6546,6 +6563,18 @@
         }
       ],
       "2026-12-23": [
+        {
+          "count": 5,
+          "referrer": "kcl.ac.uk",
+          "uniques": 3
+        },
+        {
+          "count": 2,
+          "referrer": "preview-kcl.cloud.contensis.com",
+          "uniques": 1
+        }
+      ],
+      "2026-12-24": [
         {
           "count": 5,
           "referrer": "kcl.ac.uk",
