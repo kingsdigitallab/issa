@@ -528,6 +528,14 @@
       "2026-12-22": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "referrers": {
@@ -2286,6 +2294,23 @@
           "referrer": "github.com",
           "uniques": 1
         }
+      ],
+      "2026-12-25": [
+        {
+          "count": 4,
+          "referrer": "Google",
+          "uniques": 3
+        },
+        {
+          "count": 3,
+          "referrer": "github.com",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "referrer": "ccpahc.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2816,6 +2841,14 @@
       "2026-12-22": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-23": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-24": {
+        "count": 2,
+        "uniques": 2
       }
     }
   },
@@ -2932,6 +2965,9 @@
       "visitors": 12
     },
     "2026-12-22": {
+      "visitors": 12
+    },
+    "2026-12-25": {
       "visitors": 12
     }
   },
@@ -3464,6 +3500,14 @@
       "2026-12-22": {
         "count": 5,
         "uniques": 4
+      },
+      "2026-12-23": {
+        "count": 17,
+        "uniques": 11
+      },
+      "2026-12-24": {
+        "count": 14,
+        "uniques": 8
       }
     },
     "referrers": {
@@ -6585,6 +6629,18 @@
           "referrer": "preview-kcl.cloud.contensis.com",
           "uniques": 1
         }
+      ],
+      "2026-12-25": [
+        {
+          "count": 4,
+          "referrer": "kcl.ac.uk",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "referrer": "preview-kcl.cloud.contensis.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -7113,6 +7169,14 @@
         "uniques": 2
       },
       "2026-12-22": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
         "count": 0,
         "uniques": 0
       }
