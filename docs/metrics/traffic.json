@@ -552,6 +552,10 @@
       "2026-12-28": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-29": {
+        "count": 61,
+        "uniques": 3
       }
     },
     "referrers": {
@@ -2395,6 +2399,23 @@
           "referrer": "ccpahc.ac.uk",
           "uniques": 1
         }
+      ],
+      "2026-12-30": [
+        {
+          "count": 5,
+          "referrer": "Google",
+          "uniques": 4
+        },
+        {
+          "count": 2,
+          "referrer": "github.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "ccpahc.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -2947,6 +2968,10 @@
         "uniques": 1
       },
       "2026-12-28": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-29": {
         "count": 1,
         "uniques": 1
       }
@@ -3627,6 +3652,10 @@
       "2026-12-28": {
         "count": 23,
         "uniques": 14
+      },
+      "2026-12-29": {
+        "count": 52,
+        "uniques": 12
       }
     },
     "referrers": {
@@ -6808,6 +6837,18 @@
           "referrer": "preview-kcl.cloud.contensis.com",
           "uniques": 1
         }
+      ],
+      "2026-12-30": [
+        {
+          "count": 3,
+          "referrer": "kcl.ac.uk",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "referrer": "preview-kcl.cloud.contensis.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -7362,6 +7403,10 @@
       "2026-12-28": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-29": {
+        "count": 1,
+        "uniques": 1
       }
     }
   }
