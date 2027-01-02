@@ -564,6 +564,10 @@
       "2026-12-31": {
         "count": 4,
         "uniques": 3
+      },
+      "2027-01-01": {
+        "count": 10,
+        "uniques": 9
       }
     },
     "referrers": {
@@ -2448,6 +2452,18 @@
           "referrer": "github.com",
           "uniques": 1
         }
+      ],
+      "2027-01-02": [
+        {
+          "count": 4,
+          "referrer": "Google",
+          "uniques": 3
+        },
+        {
+          "count": 2,
+          "referrer": "github.com",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -3014,6 +3030,10 @@
       "2026-12-31": {
         "count": 0,
         "uniques": 0
+      },
+      "2027-01-01": {
+        "count": 1,
+        "uniques": 1
       }
     }
   },
@@ -3136,6 +3156,9 @@
       "visitors": 12
     },
     "2026-12-29": {
+      "visitors": 12
+    },
+    "2027-01-02": {
       "visitors": 12
     }
   },
@@ -3704,6 +3727,10 @@
       "2026-12-31": {
         "count": 5,
         "uniques": 4
+      },
+      "2027-01-01": {
+        "count": 22,
+        "uniques": 13
       }
     },
     "referrers": {
@@ -6921,6 +6948,18 @@
           "referrer": "preview-kcl.cloud.contensis.com",
           "uniques": 1
         }
+      ],
+      "2027-01-02": [
+        {
+          "count": 2,
+          "referrer": "preview-kcl.cloud.contensis.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "kcl.ac.uk",
+          "uniques": 1
+        }
       ]
     },
     "views": {
@@ -7487,6 +7526,10 @@
       "2026-12-31": {
         "count": 1,
         "uniques": 1
+      },
+      "2027-01-01": {
+        "count": 0,
+        "uniques": 0
       }
     }
   }
